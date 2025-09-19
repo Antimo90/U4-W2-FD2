@@ -22,14 +22,25 @@ public class Videogame extends Game {
         return platform;
     }
 
+    public void setPlatform(Platform platform) {
+        this.platform = platform;
+    }
+
     public int getDurationGame() {
         return durationGame;
+    }
+
+    public void setDurationGame(int durationGame) {
+        this.durationGame = durationGame;
     }
 
     public TypeOfVideogame getType() {
         return type;
     }
 
+    public void setType(TypeOfVideogame type) {
+        this.type = type;
+    }
 
     @Override
     public String toString() {

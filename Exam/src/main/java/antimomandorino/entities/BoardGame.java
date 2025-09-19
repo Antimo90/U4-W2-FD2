@@ -19,8 +19,16 @@ public class BoardGame extends Game {
         return numberPlayers;
     }
 
+    public void setNumberPlayers(int numberPlayers) {
+        this.numberPlayers = numberPlayers;
+    }
+
     public int getDurationAverageMatch() {
         return durationAverageMatch;
+    }
+
+    public void setDurationAverageMatch(int durationAverageMatch) {
+        this.durationAverageMatch = durationAverageMatch;
     }
 
     @Override

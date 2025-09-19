@@ -23,19 +23,33 @@ public abstract class Game {
         return idGame;
     }
 
+    public void setIdGame(int idGame) {
+        this.idGame = idGame;
+    }
 
     public String getTitle() {
         return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
     }
 
     public LocalDate getYearOfPublication() {
         return yearOfPublication;
     }
 
+    public void setYearOfPublication(LocalDate yearOfPublication) {
+        this.yearOfPublication = yearOfPublication;
+    }
+
     public double getPrice() {
         return price;
     }
 
+    public void setPrice(double price) {
+        this.price = price;
+    }
 
     @Override
     public String toString() {
